@@ -1,0 +1,104 @@
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>🔥 BEASTMODE – Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .login-container {
+            max-width: 450px;
+            margin: 80px auto;
+            background: #1e1e1e;
+            padding: 35px 30px;
+            border-radius: 0;
+            box-shadow: 0 0 0 2px #333, 0 20px 40px rgba(0,0,0,0.8);
+            border-left: 8px solid #ff3a1a;
+        }
+        .login-container h2 {
+            font-family: 'Oswald', sans-serif;
+            text-align: center;
+            color: #ff5722;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
+        }
+        .login-container label {
+            color: #ddd;
+            text-transform: uppercase;
+            font-weight: 600;
+            font-size: 0.9rem;
+            display: block;
+            margin-bottom: 5px;
+        }
+        .login-container input {
+            width: 100%;
+            background: #2a2a2a;
+            border: 2px solid #444;
+            border-radius: 0;
+            padding: 14px 16px;
+            color: white;
+            font-size: 1rem;
+            margin-bottom: 20px;
+            box-sizing: border-box;
+        }
+        .login-container input:focus {
+            border-color: #ff3a1a;
+            box-shadow: 0 0 10px rgba(255,58,26,0.3);
+            outline: none;
+        }
+        .login-container button {
+            width: 100%;
+            background: linear-gradient(135deg, #ff3a1a, #c00000);
+            border: 1px solid #ff9900;
+            padding: 16px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 10px;
+            color: white;
+            cursor: pointer;
+            font-family: 'Oswald', sans-serif;
+        }
+        .login-container button:hover {
+            background: linear-gradient(135deg, #ff5722, #d00000);
+            box-shadow: 0 0 15px #ff3a1a;
+        }
+        .error-message {
+            color: #ff3a1a;
+            text-align: center;
+            margin-top: 15px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>🔥 BEASTMODE</h1>
+    <p>RESTRICTED AREA – AUTHORIZED PERSONNEL ONLY</p>
+</header>
+<main>
+    <div class="login-container">
+        <h2>ACCESS</h2>
+        <form action="login" method="post">
+            <label>USERNAME</label>
+            <input type="text" name="login" placeholder="Enter username" required>
+            <label>PASSWORD</label>
+            <input type="password" name="password" placeholder="Enter password" required>
+            <button type="submit">ENTER THE IRON GATES</button>
+        </form>
+        <div class="error-message">${erreur != null ? erreur : ""}</div>
+        <p style="text-align:center; margin-top:20px; color:#666;">
+            <a href="register.jsp" style="color:#ff9900; text-decoration:none;">CREATE AN ACCOUNT</a>
+        </p>
+    </div>
+</main>
+<footer>
+    <p>&copy; 2026 BEASTMODE. NO PAIN, NO GAIN.</p>
+</footer>
+</body>
+</html>
